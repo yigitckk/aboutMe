@@ -21,3 +21,5 @@ Optimisation and applied AI for small manufacturers, measured on their own data.
 | [job-queue](https://github.com/yigitckk/job-queue) | PostgreSQL-backed job queue from scratch | [postmortem](https://yigitc.tech/blog/job-queue-postmortem) |
 
 Contact: via [yigitc.tech](https://yigitc.tech).
+
+CV (PDF): [Yigit_Celik_CV.pdf](Yigit_Celik_CV.pdf)
